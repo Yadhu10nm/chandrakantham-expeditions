@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "src": "https://images.unsplash.com/photo-1695653422543-7da6d6744364?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1695653422543-7da6d6744364?w=600&q=80",
+    "category": "destinations",
+    "title": "Wayanad Misty Mornings",
+    "location": "Wayanad, Kerala"
+  },
+  {
+    "id": 2,
+    "src": "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=600&q=80",
+    "category": "destinations",
+    "title": "Munnar Tea Gardens",
+    "location": "Munnar, Kerala"
+  },
+  {
+    "id": 3,
+    "src": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=600&q=80",
+    "category": "destinations",
+    "title": "Kodaikanal Lake View",
+    "location": "Kodaikanal, Tamil Nadu"
+  },
+  {
+    "id": 4,
+    "src": "https://images.unsplash.com/photo-1533130061792-64b345e4a833?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1533130061792-64b345e4a833?w=600&q=80",
+    "category": "vehicles",
+    "title": "Premium Travel Coach",
+    "location": "Thalassery, Kannur"
+  },
+  {
+    "id": 5,
+    "src": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600&q=80",
+    "category": "destinations",
+    "title": "Western Ghats Sunset",
+    "location": "Kerala Highlands"
+  },
+  {
+    "id": 6,
+    "src": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600&q=80",
+    "category": "destinations",
+    "title": "Mountain Peak Views",
+    "location": "Wayanad, Kerala"
+  },
+  {
+    "id": 7,
+    "src": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1570168007204-dfb528c6958f?w=600&q=80",
+    "category": "tours",
+    "title": "Group Adventure Tour",
+    "location": "Kerala"
+  },
+  {
+    "id": 8,
+    "src": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1571896349842-33c89424de2d?w=600&q=80",
+    "category": "tours",
+    "title": "Luxury Resort Stay",
+    "location": "Munnar, Kerala"
+  },
+  {
+    "id": 9,
+    "src": "https://images.unsplash.com/photo-1548013146-72479768bada?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1548013146-72479768bada?w=600&q=80",
+    "category": "destinations",
+    "title": "Misty Hill Valleys",
+    "location": "Kodaikanal, Tamil Nadu"
+  },
+  {
+    "id": 10,
+    "src": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600&q=80",
+    "category": "destinations",
+    "title": "Forest Trail Walk",
+    "location": "Wayanad, Kerala"
+  },
+  {
+    "id": 11,
+    "src": "https://images.unsplash.com/photo-1605130284535-11dd9eedc58a?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1605130284535-11dd9eedc58a?w=600&q=80",
+    "category": "destinations",
+    "title": "Tea Plantation Walk",
+    "location": "Munnar, Kerala"
+  },
+  {
+    "id": 12,
+    "src": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=1200&q=80",
+    "thumb": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=600&q=80",
+    "category": "tours",
+    "title": "Scenic Road Journey",
+    "location": "Kerala Highways"
+  }
+]

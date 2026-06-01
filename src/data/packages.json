@@ -1,0 +1,209 @@
+[
+  {
+    "id": "wayanad",
+    "name": "Wayanad",
+    "emoji": "❤️",
+    "tagline": "Land of Forests & Waterfalls",
+    "duration": "3 Days / 2 Nights",
+    "price": "₹8,500",
+    "pricePerPerson": 8500,
+    "shortDescription": "Explore misty hills, ancient caves, and serene wildlife sanctuaries in God's Own Country.",
+    "image": "https://images.unsplash.com/photo-1695653422543-7da6d6744364?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800&q=80",
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800&q=80",
+      "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=800&q=80"
+    ],
+    "description": "Wayanad is a pristine district nestled in the Western Ghats of Kerala, blessed with lush forests, rolling hills, and rich tribal heritage. This package takes you through the most iconic spots — from the ancient Edakkal Caves with their mysterious petroglyphs to the thundering Soochipara Waterfalls. Experience wildlife up close at the Wayanad Wildlife Sanctuary and unwind in the tranquil embrace of tea and coffee plantations.",
+    "highlights": [
+      "Edakkal Caves exploration",
+      "Soochipara & Meenmutty Waterfalls",
+      "Wayanad Wildlife Sanctuary safari",
+      "Chembra Peak trek",
+      "Bamboo rafting at Pookode Lake",
+      "Tribal village cultural visit"
+    ],
+    "inclusions": [
+      "AC vehicle throughout the journey",
+      "Hotel accommodation (2 nights)",
+      "Daily breakfast",
+      "All sightseeing as per itinerary",
+      "Experienced local guide",
+      "Toll & parking charges"
+    ],
+    "exclusions": [
+      "Personal expenses",
+      "Lunch and dinner",
+      "Entry fees to attractions",
+      "Tips and gratuities"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Departure & Arrival",
+        "description": "Depart from Thalassery early morning. Drive through scenic Thamarassery Ghat. Check in at resort. Evening visit to Pookode Lake. Overnight stay."
+      },
+      {
+        "day": 2,
+        "title": "Adventure Day",
+        "description": "Early morning visit to Edakkal Caves. Afternoon trek to Soochipara Waterfalls. Evening tribal cultural programme. Overnight stay."
+      },
+      {
+        "day": 3,
+        "title": "Wildlife & Return",
+        "description": "Morning wildlife sanctuary jeep safari. Visit Chembra Peak viewpoint. Post-lunch departure. Return to Thalassery by evening."
+      }
+    ],
+    "pickup": "Thalassery, Kannur (Pickup from your location within Kannur District)",
+    "category": "featured"
+  },
+  {
+    "id": "kodai",
+    "name": "Kodaikanal",
+    "emoji": "❤️",
+    "tagline": "Princess of Hill Stations",
+    "duration": "4 Days / 3 Nights",
+    "price": "₹12,000",
+    "pricePerPerson": 12000,
+    "shortDescription": "Discover the magic of misty valleys, pristine lakes, and breathtaking viewpoints in this Himalayan gem of the South.",
+    "image": "https://images.unsplash.com/photo-1582510003544-4d00b7f74220?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1548013146-72479768bada?w=800&q=80",
+      "https://images.unsplash.com/photo-1470770903676-69b98201ea1c?w=800&q=80",
+      "https://images.unsplash.com/photo-1425321403933-59b7d10e9ea8?w=800&q=80"
+    ],
+    "description": "Kodaikanal, the 'Gift of the Forest', perches at 7,200 feet in the Palani Hills of Tamil Nadu. Known as the Princess of Hill Stations, it enchants visitors with its star-shaped lake, rolling grasslands, and misty peaks. Our carefully crafted 4-day package lets you experience the best of Kodai — from the enchanting Coaker's Walk at sunrise to the mystical Pillar Rocks shrouded in clouds.",
+    "highlights": [
+      "Kodaikanal Lake boating",
+      "Coaker's Walk at sunrise",
+      "Pillar Rocks viewpoint",
+      "Bryant Park botanical garden",
+      "Silver Cascade & Bear Shola Falls",
+      "Dolphin's Nose viewpoint"
+    ],
+    "inclusions": [
+      "AC vehicle throughout the journey",
+      "Hotel accommodation (3 nights)",
+      "Daily breakfast",
+      "All sightseeing as per itinerary",
+      "Experienced driver-guide",
+      "Toll & parking charges"
+    ],
+    "exclusions": [
+      "Personal expenses",
+      "Lunch and dinner",
+      "Entry fees to attractions",
+      "Tips and gratuities"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Thalassery to Kodai",
+        "description": "Early morning departure. Drive through Tamil Nadu. Evening check-in and leisure walk around Kodaikanal Lake. Overnight stay."
+      },
+      {
+        "day": 2,
+        "title": "Viewpoints & Valleys",
+        "description": "Sunrise at Coaker's Walk. Visit Pillar Rocks, Green Valley View. Afternoon boating on Kodaikanal Lake. Bryant Park stroll. Overnight stay."
+      },
+      {
+        "day": 3,
+        "title": "Waterfalls & Forests",
+        "description": "Silver Cascade Falls. Bear Shola Falls. Chettiar Park. Evening at leisure exploring the market. Overnight stay."
+      },
+      {
+        "day": 4,
+        "title": "Dolphin's Nose & Return",
+        "description": "Morning visit to Dolphin's Nose and Berijam Lake (permit required). Post-lunch departure. Return to Thalassery by night."
+      }
+    ],
+    "pickup": "Thalassery, Kannur (Pickup from your location within Kannur District)",
+    "category": "featured"
+  },
+  {
+    "id": "munnar",
+    "name": "Munnar",
+    "emoji": "❤️",
+    "tagline": "Heaven on Earth",
+    "duration": "3 Days / 2 Nights",
+    "price": "₹9,500",
+    "pricePerPerson": 9500,
+    "shortDescription": "Lose yourself in endless emerald tea gardens, misty mountains, and the world's most scenic hill station in Kerala.",
+    "image": "https://images.unsplash.com/photo-1587474260584-136574528ed5?w=800&q=80",
+    "gallery": [
+      "https://images.unsplash.com/photo-1605130284535-11dd9eedc58a?w=800&q=80",
+      "https://images.unsplash.com/photo-1569735849887-4fa6a16be063?w=800&q=80",
+      "https://images.unsplash.com/photo-1598091383021-15ddea10925d?w=800&q=80"
+    ],
+    "description": "Munnar is where Kerala meets the sky. Draped in 80,000 acres of sprawling tea plantations, this idyllic hill station sits at 1,600 meters above sea level in the Western Ghats. Our Munnar package is crafted to give you the most authentic experience — from waking up to misty mornings in tea country to encountering the rare Nilgiri Tahr in their natural habitat at Eravikulam National Park.",
+    "highlights": [
+      "Eravikulam National Park (Nilgiri Tahr)",
+      "Mattupetty Dam & Echo Point",
+      "Top Station panoramic views",
+      "Tea Museum & factory visit",
+      "Attukal & Lakkam Waterfalls",
+      "Rajamala viewpoint"
+    ],
+    "inclusions": [
+      "AC vehicle throughout the journey",
+      "Hotel accommodation (2 nights)",
+      "Daily breakfast",
+      "All sightseeing as per itinerary",
+      "Tea estate guided tour",
+      "Toll & parking charges"
+    ],
+    "exclusions": [
+      "Personal expenses",
+      "Lunch and dinner",
+      "Entry fees to national park",
+      "Tips and gratuities"
+    ],
+    "itinerary": [
+      {
+        "day": 1,
+        "title": "Thalassery to Munnar",
+        "description": "Early morning departure. Scenic drive through Adimali. Check-in at hotel. Evening tea estate walk and visit to Attukal Waterfalls. Overnight stay."
+      },
+      {
+        "day": 2,
+        "title": "National Park & Viewpoints",
+        "description": "Early morning Eravikulam National Park visit. Afternoon Mattupetty Dam, Echo Point. Top Station sunset. Tea Museum visit. Overnight stay."
+      },
+      {
+        "day": 3,
+        "title": "Scenic Return",
+        "description": "Morning at Rajamala viewpoint. Lakkam Waterfalls visit. Tea factory tour. Post-lunch departure. Return to Thalassery by evening."
+      }
+    ],
+    "pickup": "Thalassery, Kannur (Pickup from your location within Kannur District)",
+    "category": "featured"
+  },
+  {
+    "id": "custom",
+    "name": "Custom Tour",
+    "emoji": "✨",
+    "tagline": "Your Dream, Our Expertise",
+    "duration": "As per your choice",
+    "price": "Custom Pricing",
+    "pricePerPerson": 0,
+    "shortDescription": "Have a specific destination in mind? Let us craft a personalised journey just for you — your pace, your places, your story.",
+    "image": "https://images.unsplash.com/photo-1530789253388-582c481c54b0?w=800&q=80",
+    "gallery": [],
+    "description": "Every traveller has a unique vision. Maybe it's the backwaters of Alleppey, the beaches of Goa, the temples of Hampi, or a custom Kerala circuit. At Chandrakantham Expeditions, we believe travel should be personal. Tell us your dream destination, your travel dates, your group size, and your budget — and we'll do the rest.",
+    "highlights": [
+      "Any destination in Kerala & South India",
+      "Flexible itinerary planning",
+      "Group & family packages",
+      "Corporate tour packages",
+      "Honeymoon special packages",
+      "Budget & luxury options"
+    ],
+    "inclusions": [
+      "Everything tailored to your needs"
+    ],
+    "exclusions": [],
+    "itinerary": [],
+    "pickup": "Thalassery, Kannur",
+    "category": "custom"
+  }
+]

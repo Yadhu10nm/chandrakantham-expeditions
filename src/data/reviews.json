@@ -1,0 +1,56 @@
+[
+  {
+    "id": 1,
+    "name": "Arjun Nambiar",
+    "location": "Kozhikode",
+    "rating": 5,
+    "review": "Absolutely fantastic experience! Our Wayanad trip was perfectly organized. The driver was professional, hotel was excellent, and the itinerary covered all the best spots. Will definitely book again!",
+    "package": "Wayanad Package",
+    "avatar": "AN"
+  },
+  {
+    "id": 2,
+    "name": "Priya Krishnan",
+    "location": "Kannur",
+    "rating": 5,
+    "review": "Chandrakantham Expeditions made our Munnar honeymoon absolutely magical. Every detail was taken care of — from the scenic room to the private tea estate walk. Thank you so much!",
+    "package": "Munnar Package",
+    "avatar": "PK"
+  },
+  {
+    "id": 3,
+    "name": "Mohammed Shafiq",
+    "location": "Thalassery",
+    "rating": 5,
+    "review": "Best travel experience ever! The Kodaikanal trip was breathtaking. Our driver Rajan was knowledgeable and very helpful throughout. Highly recommend Chandrakantham to everyone!",
+    "package": "Kodaikanal Package",
+    "avatar": "MS"
+  },
+  {
+    "id": 4,
+    "name": "Divya Menon",
+    "location": "Kannur",
+    "rating": 5,
+    "review": "We booked a custom family tour and it exceeded all expectations. The team was available 24/7 for any queries. The vehicle was luxurious and well-maintained. A truly premium experience!",
+    "package": "Custom Family Tour",
+    "avatar": "DM"
+  },
+  {
+    "id": 5,
+    "name": "Sreejith Kumar",
+    "location": "Payyanur",
+    "rating": 5,
+    "review": "Third time booking with them and every trip just gets better. Transparent pricing, no hidden charges, and always on time. Chandrakantham Expeditions is genuinely the best in the region.",
+    "package": "Wayanad Package",
+    "avatar": "SK"
+  },
+  {
+    "id": 6,
+    "name": "Aisha Fathima",
+    "location": "Iritty",
+    "rating": 4,
+    "review": "Wonderful trip to Munnar! The package was value for money and the accommodation was top-notch. Would have loved more time at Top Station but overall a fantastic journey. Highly recommended!",
+    "package": "Munnar Package",
+    "avatar": "AF"
+  }
+]
